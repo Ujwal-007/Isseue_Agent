@@ -14,21 +14,9 @@
 
 ## Screenshots
 
-### 1. Test suite passing
-
-![pytest output showing all tests passing](https://github.com/user-attachments/assets/PASTE_ID_1)
-
-_`python -m pytest -v` on Python 3.13 (Windows). Every test runs against temporary directories and mocks, so no network, API key or real repository is needed._
-
-### 2. The Streamlit dashboard
-
-![Streamlit dashboard showing the triage report](https://github.com/user-attachments/assets/PASTE_ID_2)
-
-_`Agent_home.py`: telemetry strip, shallow-clone cache controls, and Report, Patch and JSON tabs for one triage run._
-
-### 3. A dry run from the CLI
-
-![CLI dry run on a real GitHub issue](https://github.com/user-attachments/assets/PASTE_ID_3)
+![pytest output showing all tests passing](docs/pytest.png)
+![Streamlit dashboard showing the triage report](docs/dashboard.png)
+![CLI dry run on a real GitHub issue](docs/cli-dry-run.png)
 
 _A real dry run against [pallets/click issue #3933](https://github.com/pallets/click/issues/3933): the issue is fetched and the repository searched, but no LLM call is made._
 
