@@ -9,8 +9,7 @@
 ![Interface](https://img.shields.io/badge/interface-CLI%20%7C%20Streamlit-orange)
 ![Status](https://img.shields.io/badge/status-portfolio%20project-lightgrey)
 
-> **Demo:** _(add your 45-second GIF or video link here)_
-> `![demo](docs/demo.gif)`
+
 
 ## Screenshots
 
