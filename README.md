@@ -1,4 +1,4 @@
-# 🤖 Issue Triage Agent
+#Issue Triage Agent
 
 **A security-minded, read-only Python agent that reads a GitHub issue, finds related code in a local copy of the repository, asks an LLM for a triage summary and a suggested fix, and checks the proposed patch before showing it to me, with a CLI and a Streamlit dashboard.**
 
